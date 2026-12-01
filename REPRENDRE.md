@@ -69,8 +69,9 @@ Formats qui marchent sur TikTok (25/10–16/11) : « Ce PC dormait depuis 2006 �
 | 04/12 | 17:00 | Trial « 3 bruits » | TT, IG, FB + YT |
 | 04/12 | 18:30 | Logo animé Grand Theft Desktop | TT, IG, FB + YT |
 
-### Série pixel art du 05/12 au 15/12 (programmée le 01/12)
+### Série pixel art du 05/12 au 15/12 (44 brouillons Metricool créés le 01/12, à valider par Alexis)
 
+Les publications auto ont été refusées côté outil : tout est en **brouillon** (draft: true). Pour publier, Alexis valide chaque brouillon dans Metricool (ou donne son accord explicite pour les passer en programmé).
 2 Reels par jour, 7:30 et 17:00, TikTok + Instagram + Facebook (+ YouTube Short séparé). Fichiers : `videos/px/`. Textes : `studio/planning_px.json`.
 Trois formats testés en parallèle :
 - **P = « POV : … en 2005 »** (`studio/reels_pov.py`) : 5 à 7 vignettes pixel, légende en bas. P1 sortie d'école, P2 décembre, P3 24 décembre, P4 mercredi, P5 22h, P6 vacances de Noël, P7 vendredi soir, P8 ta chambre.
