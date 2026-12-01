@@ -24,6 +24,8 @@ URL d'un média hébergé ici :
 - Ne jamais citer le nombre de jeux de l'app.
 - Français uniquement, une seule langue par post.
 - Typo lisible : **Inter ExtraBold** partout (le pixel « Jersey 15 » a été jugé illisible).
+- **Depuis le 01/12 : uniquement des Reels, aucun carrousel** (consigne d'Alexis). Varier les formats, en pixel art dessiné par code (pas d'IA).
+- Consigne d'Alexis (01/12) : tester les formats en continu jusqu'à trouver la bonne formule, mesurer, réorienter.
 - Reels verticaux 1080×1920, **≤ 20 s**, hook fort dès la première seconde (texte à l'écran dès la frame 0).
 - Dernière slide des carrousels : **desktop2000.com** (carte de fin `carrousels/dump/dump_fin.jpg`).
 - Horaires : **matin ou fin d'après-midi, jamais en journée**. Créneaux utilisés : 7:30, 8:30, 9:45, 17:00, 18:30.
@@ -67,7 +69,29 @@ Formats qui marchent sur TikTok (25/10–16/11) : « Ce PC dormait depuis 2006 �
 | 04/12 | 17:00 | Trial « 3 bruits » | TT, IG, FB + YT |
 | 04/12 | 18:30 | Logo animé Grand Theft Desktop | TT, IG, FB + YT |
 
-**Rien n'est programmé après le 04/12.** Prochaine étape : produire de nouveaux contenus pour le 05/12 et après.
+### Série pixel art du 05/12 au 15/12 (programmée le 01/12)
+
+2 Reels par jour, 7:30 et 17:00, TikTok + Instagram + Facebook (+ YouTube Short séparé). Fichiers : `videos/px/`. Textes : `studio/planning_px.json`.
+Trois formats testés en parallèle :
+- **P = « POV : … en 2005 »** (`studio/reels_pov.py`) : 5 à 7 vignettes pixel, légende en bas. P1 sortie d'école, P2 décembre, P3 24 décembre, P4 mercredi, P5 22h, P6 vacances de Noël, P7 vendredi soir, P8 ta chambre.
+- **T = « Comment ça marchait ? »** (`studio/reels_tech.py`) : 5 étapes expliquées. T1 grésillement GSM, T2 filtre ADSL, T3 télécarte, T4 rembobiner VHS, T5 souffler dans les cartouches, T6 infrarouge vu par la caméra, T7 flash du jetable, T8 antichoc CD.
+- **Q = « Devine l'objet »** (`studio/reels_quiz.py`) : 3 objets pixelisés qui deviennent nets.
+
+| Date | 7:30 | 17:00 |
+|---|---|---|
+| 05/12 | T1 | P1 |
+| 06/12 | Q1 | T2 |
+| 07/12 | P2 | T3 |
+| 08/12 | Q2 | P8 |
+| 09/12 | T4 | P5 |
+| 10/12 | P4 | Q3 |
+| 11/12 | T5 | Q4 |
+| 12/12 | T6 | P7 |
+| 13/12 | Q5 | T7 |
+| 14/12 | P3 | T8 |
+| 15/12 | Q6 | P6 |
+
+**Rien n'est programmé après le 15/12.** Prochaine étape : comparer les vues par format (P / T / Q) sur TikTok et Instagram, puis produire la suite en doublant le format gagnant.
 
 ## 6. Questions encore ouvertes
 
@@ -91,6 +115,7 @@ Scripts Python/Node utilisés pour fabriquer les reels et carrousels :
 | `covers.py` | Couvertures texte des carrousels (1080×1350) |
 | `gta.py`, `logo.py` | Parodie Grand Theft Desktop (reels + logo animé) |
 | `voice.py`, `asr.py` | Voix piper-tts (fr_FR-tom-medium) et vérification whisper |
+| `px05.py`, `props05.py` | Moteur des Reels pixel art (toile 180×320 ×6, hook en haut, légendes, fondu pixel, carte de fin) et décors/objets réutilisables. `python3 reels_pov.py P1` → `out/P1.mp4`, `python3 reels_pov.py P1 check` → planche de contrôle |
 | `patches/` | Fichiers du jeu modifiés **uniquement en local** pour filmer (voir ci-dessous) |
 
 ### Remonter l'atelier dans une nouvelle session
