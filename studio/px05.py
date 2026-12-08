@@ -284,6 +284,9 @@ def frame(reel, tl, total, t):
     return big
 
 
+NOMUSIC = __import__('os').environ.get('NOMUSIC') == '1'  # 08/12 : Alexis ne veut plus de musique synthé
+
+
 def audio(reel, tl, total):
     n = int((total + 0.3) * SR)
     fx = np.zeros(n)
@@ -293,7 +296,7 @@ def audio(reel, tl, total):
             place(fx, sfx.whoosh(0.16), st - 0.04, 0.25)
         for (tt, nm, *g) in [(x if len(x) == 3 else (*x, 0.8)) for x in s.sfx]:
             place(fx, snd(nm), st + tt, g[0])
-    m = reel.get('music', {})
+    m = None if NOMUSIC else reel.get('music', {})
     if m is not None:
         end_t = tl[-1][0] if reel.get('end', True) else total
         bed = sfx.chiptune(end_t, **m)
@@ -301,7 +304,7 @@ def audio(reel, tl, total):
         bed[-k:] *= np.linspace(1, 0, k)
         place(mu, bed, 0, reel.get('music_gain', 0.2))
     out = fx + mu
-    return out / max(1e-6, np.abs(out).max()) * 0.95, total
+    return out / max(1e-6, np.abs(out).max()) * (0.5 if NOMUSIC else 0.95), total
 
 
 def render(reel, check=False):
@@ -329,7 +332,7 @@ def render(reel, check=False):
         p.stdin.write(frame(reel, tl, total, i / FPS).tobytes())
     p.stdin.close(); p.wait()
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'/tmp/pxv_{name}.mp4', '-i', f'/tmp/pxa_{name}.wav',
-                    '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
+                    '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'volume=1.0' if NOMUSIC else 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
                     '-c:a', 'aac', '-b:a', '192k', '-shortest', f'out/{name}.mp4'], check=True)
     print('ok', name, round(total, 2))
 
