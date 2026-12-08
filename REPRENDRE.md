@@ -72,6 +72,8 @@ Formats qui marchent sur TikTok (25/10–16/11) : « Ce PC dormait depuis 2006 �
 ### Série pixel art du 05/12 au 15/12 (44 posts Metricool programmés en publication auto le 01/12, accord d'Alexis)
 
 Créés d'abord en brouillon, puis passés en **programmé** (draft: false) le 01/12 après l'accord d'Alexis. Mesure des vues par format (P / T / Q) prévue le 07/12, puis suite à partir du 16/12 en doublant le format gagnant.
+
+**08/12 :** à la demande d'Alexis, plus de musique synthé. Les 15 Reels restants (P8 du 08/12 17:00 → P6 du 15/12) ont été refaits sans musique, bruitages discrets seuls (`NOMUSIC=1 python3 reels_X.py …`, fichiers `videos/px/*_v2.mp4`), et remplacés dans Metricool. Pour la suite : pas de son généré par code, viser de vrais bruitages CC0 ou la musique de la bibliothèque IG/TikTok.
 2 Reels par jour, 7:30 et 17:00, TikTok + Instagram + Facebook (+ YouTube Short séparé). Fichiers : `videos/px/`. Textes : `studio/planning_px.json`.
 Trois formats testés en parallèle :
 - **P = « POV : … en 2005 »** (`studio/reels_pov.py`) : 5 à 7 vignettes pixel, légende en bas. P1 sortie d'école, P2 décembre, P3 24 décembre, P4 mercredi, P5 22h, P6 vacances de Noël, P7 vendredi soir, P8 ta chambre.
