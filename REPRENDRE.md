@@ -141,3 +141,7 @@ Photos déjà utilisées (à ne pas réutiliser trop vite) : Tamagotchi 17814097
 - Reels jeux avec hooks : « Fruit Ninja… mais avec des légumes » (Coupe-légumes), « Tu te souviens de Pac-Man ? » (Croque-pixels), « Ne cligne pas des yeux » (Mission Tortue).
 - Carrousels souvenirs : « La récré » (billes, élastique, osselets, cartes), « Le goûter / la boum » (gâteau d'anniversaire, sodas, pop-corn, boule à facettes), « Les vacances en 2005 ».
 - Format couverture : texte Inter sur fond bleu nuit, mot-clé en jaune, « Swipe → ».
+
+
+### Série quiz du 16 au 23/12 (16 brouillons Metricool créés le 11/12, à valider par Alexis)
+Gagnant du test 05-15/12 : « Devine l'objet » (TT 282 vues moy., zapping IG 37 % vs 48-57 %). 8 Reels Q7-Q14, `studio/reels_quiz2.py` (`SILENT=1 python3 reels_quiz2.py Q7`), 11,4 s, 3 objets x 3,2 s, coupe toutes les 0,8 s, objet qui bouge dès la 1re image, **vidéo muette** (aucun son généré par code ; ajouter un son de la bibliothèque IG/TikTok à la validation). 1 Reel/jour à 17:00, du 16 au 23/12. Fichiers : `videos/quiz/Q7..Q14.mp4`.
