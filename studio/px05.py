@@ -284,7 +284,8 @@ def frame(reel, tl, total, t):
     return big
 
 
-NOMUSIC = __import__('os').environ.get('NOMUSIC') == '1'  # 08/12 : Alexis ne veut plus de musique synthé
+SILENT = __import__('os').environ.get('SILENT') == '1'  # 11/12 : aucun son généré par code
+NOMUSIC = SILENT or __import__('os').environ.get('NOMUSIC') == '1'  # 08/12 : Alexis ne veut plus de musique synthé
 
 
 def audio(reel, tl, total):
@@ -304,6 +305,8 @@ def audio(reel, tl, total):
         bed[-k:] *= np.linspace(1, 0, k)
         place(mu, bed, 0, reel.get('music_gain', 0.2))
     out = fx + mu
+    if SILENT:
+        return np.zeros(n), total
     return out / max(1e-6, np.abs(out).max()) * (0.5 if NOMUSIC else 0.95), total
 
 
