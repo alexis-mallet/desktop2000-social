@@ -143,5 +143,8 @@ Photos déjà utilisées (à ne pas réutiliser trop vite) : Tamagotchi 17814097
 - Format couverture : texte Inter sur fond bleu nuit, mot-clé en jaune, « Swipe → ».
 
 
-### Série quiz du 16 au 23/12 (16 posts programmés en publication auto, accord d'Alexis le 11/12)
+### ARRÊT (14/12, 23h59) : quiz et rendu pixel art rejetés par Alexis
+« les quizz c'est nul, le rendu est moche rien ne va » puis « arrête tout de suite de publier les objets à découvrir ». Les 18 posts quiz restants (Q6 du 15/12 7:30 + Q7-Q14 du 16 au 23/12) sont passés en BROUILLON dans Metricool : ne jamais les reprogrammer. Q15-Q20 abandonnés. Ne plus produire de quiz ni ce style pixel art par code ; attendre 1-2 Reels de référence d'Alexis avant de repartir. Reste programmé : POV « vacances de Noël » 15/12 17:00 (question posée à Alexis).
+
+### (Historique) Série quiz du 16 au 23/12, retirée le 14/12
 Gagnant du test 05-15/12 : « Devine l'objet » (TT 282 vues moy., zapping IG 37 % vs 48-57 %). 8 Reels Q7-Q14, `studio/reels_quiz2.py` (`SILENT=1 python3 reels_quiz2.py Q7`), 11,4 s, 3 objets x 3,2 s, coupe toutes les 0,8 s, objet qui bouge dès la 1re image, rendu muet puis musique = valse de Chopin en la mineur, enregistrement CC0 (`studio/music/`, voir LICENCE.txt), fichiers `videos/quiz/Q*_piano.mp4`. 1 Reel/jour à 17:00, du 16 au 23/12. Fichiers : `videos/quiz/Q7..Q14.mp4`.
