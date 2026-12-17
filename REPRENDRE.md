@@ -152,5 +152,5 @@ Gagnant du test 05-15/12 : « Devine l'objet » (TT 282 vues moy., zapping IG 37
 ### 17/12 : Reels filmés sur de vraies parties de l'app (aperçus, rien de programmé)
 Après le rejet du pixel art par code, Alexis a demandé (17/12, 1h) « du contenu incroyable, forts hooks, rendu beau ». desktop2000.com est maintenant autorisé dans le réseau du cloud.
 Méthode : `studio/vraies-parties/` (Playwright + horloge simulée, capture image par image 1080×1920 ; module du jeu patché en local pour piloter un bot ; montage `*_edit.py` + `comp.py`, piano Chopin CC0).
-Vidéos : `videos/vraies-parties/` R1 Démineur A ou B, R2 Gratte-ciel 100 étages, R3 Snake tout l'écran, R4 Mission Tortue 1000 m. En attente de l'accord d'Alexis.
+Vidéos : `videos/vraies-parties/` R1 Démineur A ou B, R2 Gratte-ciel 100 étages, R3 Snake tout l'écran, R4 Mission Tortue 1000 m. **Programmés le 17/12 (accord d'Alexis « tout ») : 1 par jour à 18:30 du 17 au 20/12, IG+FB+TT + YouTube séparé, publication auto.**
 À savoir : dans Snake, remplir tout l'écran affiche « PERDU » (die() appelé sur la victoire) ; le Reel s'arrête sur l'écran plein.
