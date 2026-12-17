@@ -148,3 +148,9 @@ Photos déjà utilisées (à ne pas réutiliser trop vite) : Tamagotchi 17814097
 
 ### (Historique) Série quiz du 16 au 23/12, retirée le 14/12
 Gagnant du test 05-15/12 : « Devine l'objet » (TT 282 vues moy., zapping IG 37 % vs 48-57 %). 8 Reels Q7-Q14, `studio/reels_quiz2.py` (`SILENT=1 python3 reels_quiz2.py Q7`), 11,4 s, 3 objets x 3,2 s, coupe toutes les 0,8 s, objet qui bouge dès la 1re image, rendu muet puis musique = valse de Chopin en la mineur, enregistrement CC0 (`studio/music/`, voir LICENCE.txt), fichiers `videos/quiz/Q*_piano.mp4`. 1 Reel/jour à 17:00, du 16 au 23/12. Fichiers : `videos/quiz/Q7..Q14.mp4`.
+
+### 17/12 : Reels filmés sur de vraies parties de l'app (aperçus, rien de programmé)
+Après le rejet du pixel art par code, Alexis a demandé (17/12, 1h) « du contenu incroyable, forts hooks, rendu beau ». desktop2000.com est maintenant autorisé dans le réseau du cloud.
+Méthode : `studio/vraies-parties/` (Playwright + horloge simulée, capture image par image 1080×1920 ; module du jeu patché en local pour piloter un bot ; montage `*_edit.py` + `comp.py`, piano Chopin CC0).
+Vidéos : `videos/vraies-parties/` R1 Démineur A ou B, R2 Gratte-ciel 100 étages, R3 Snake tout l'écran, R4 Mission Tortue 1000 m. En attente de l'accord d'Alexis.
+À savoir : dans Snake, remplir tout l'écran affiche « PERDU » (die() appelé sur la victoire) ; le Reel s'arrête sur l'écran plein.
