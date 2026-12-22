@@ -40,3 +40,21 @@ mk('w3','🥂','Nouvel An 🥂','Thomas, Inès, Karim, Léo, Sarah',
    [[0,'Ma résolution 2027<br>devant <em>mes potes :</em>'],[4.75,'Ils y croient :<br><em>0 %.</em>'],[5.7,'Le 31 décembre<br><em>suivant :</em>'],[9.45,'C’est quoi<br><em>ta résolution ?</em>']],
    'vendredi 31 décembre','23:59','Ils y croient')
 print('ok')
+# W4 boss
+mk('w4','💼','Équipe Marketing','Patrick (manager), Julie, Nadia, Théo',
+   {"Patrick":"#FF8A00","Julie":"#E0409A","Nadia":"#18A957","Théo":"#8B5CF6"},
+   [[0.05,'ME','Petite annonce : je lance mon app le soir 🚀'],[.55,'Patrick','le soir ?'],[.95,'Patrick','et tes slides de lundi ?'],[1.35,'Julie','c’est sur le temps de travail ? 😬'],
+    [1.75,'Théo','c’est une app de quoi'],[2.15,'Nadia','mon beau-frère a essayé, il a tout perdu'],[2.55,'Patrick','on en parle à ton entretien annuel'],[2.95,'Théo','c’est une crypto ?'],
+    [3.35,'Julie','courage hein'],[3.9,'TYP',''],[4.45,'ME','ok']],
+   [[5.95,'Patrick','tu as 5 min ? pour ton app'],[6.55,'Julie','ma fille l’utilise tous les jours'],[7.15,'Théo','tu recrutes ?'],[7.75,'Nadia','mon beau-frère veut te parler'],[8.35,'Patrick','on pourrait la proposer à nos clients ?']],
+   [[0,'J’ai dit à mon boss<br>que je lançais <em>mon app :</em>'],[4.75,'Ma carrière :<br><em>0 %.</em>'],[5.7,'Un an<br><em>plus tard :</em>'],[9.45,'Envoie ça au collègue<br>qui <em>doutait.</em>']],
+   'jeudi 9 décembre','09:12','Ma carrière')
+# W5 date
+mk('w5','💬','Camille','en ligne',
+   {"Camille":"#E0409A"},
+   [[0.05,'Camille','et toi tu fais quoi le soir ?'],[.55,'ME','je code une app 🚀'],[.95,'Camille','ah.'],[1.35,'Camille','genre une app de rencontre ?'],
+    [1.75,'ME','non une app pour'],[2.15,'Camille','tu fais ça tous les soirs ?'],[2.55,'Camille','même le samedi ?'],[2.95,'Camille','bon je dois y aller'],
+    [3.35,'Camille','bonne chance pour ton app'],[3.9,'TYP',''],[4.45,'ME','ok']],
+   [[5.95,'Camille','c’est toi l’app dont tout le monde parle ??'],[6.55,'Camille','ma coloc l’utilise'],[7.15,'Camille','tu fais quoi samedi ?'],[7.75,'Camille','c’était une blague le « bonne chance » hein'],[8.35,'Camille','tu codes ce soir ?']],
+   [[0,'J’ai dit à mon date<br>que je codais <em>une app :</em>'],[4.75,'Intérêt :<br><em>0 %.</em>'],[5.7,'Six mois<br><em>plus tard :</em>'],[9.45,'Ça t’est déjà<br><em>arrivé ?</em>']],
+   'samedi 19 juin','21:47','Intérêt')

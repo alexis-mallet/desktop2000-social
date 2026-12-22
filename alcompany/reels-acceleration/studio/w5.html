@@ -1,0 +1,60 @@
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+#panel{background:#0F0F13}
+.hd{position:absolute;left:0;top:0;width:100%;height:200px;background:#17171C;z-index:3;display:flex;align-items:center;gap:28px;padding:0 44px;border-bottom:1.5px solid #26262C}
+.hd .bk{color:#4D7BFF;font-size:70px;font-weight:300}
+.gi{width:110px;height:110px;border-radius:55px;background:linear-gradient(135deg,#FFD500,#FF2B3A);display:flex;align-items:center;justify-content:center;font-size:58px}
+.hd b{display:block;color:#fff;font-size:50px;font-weight:700}.hd small{color:#8E8E96;font-size:34px}
+#msgs{position:absolute;left:0;top:200px;width:100%;padding:30px 36px}
+.m{display:flex;align-items:flex-end;gap:18px;margin-bottom:20px;transform-origin:left bottom}
+.m.me{justify-content:flex-end;transform-origin:right bottom}
+.av{width:84px;height:84px;border-radius:42px;flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:38px}
+.bu{max-width:760px;background:#26262C;color:#fff;font-size:46px;line-height:1.25;padding:22px 32px;border-radius:40px 40px 40px 12px}
+.bu small{display:block;font-size:32px;font-weight:700;margin-bottom:4px}
+.me .bu{background:#2F5BFF;border-radius:40px 40px 12px 40px}
+.dots i{display:inline-block;width:18px;height:18px;border-radius:9px;background:#9a9aa3;margin:0 5px}
+#lock{position:absolute;inset:0;z-index:4;background:radial-gradient(circle at 20% 25%,#2F5BFF 0,transparent 45%),radial-gradient(circle at 85% 70%,#FFD500 0,transparent 35%),radial-gradient(circle at 70% 15%,#FF2B3A 0,transparent 30%),#00134D}
+#lock .dt{text-align:center;color:#fff;font-size:44px;font-weight:600;margin-top:50px;opacity:.9}
+#lock .ck{text-align:center;color:#fff;font-size:200px;font-weight:700;letter-spacing:-.04em;line-height:1;margin-top:6px}
+.nt{position:absolute;left:40px;width:1000px;background:rgba(245,245,250,.86);border-radius:44px;padding:28px 34px;display:flex;gap:26px;align-items:flex-start;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.nt .ic{width:92px;height:92px;border-radius:24px;background:#34C759;flex:none;display:flex;align-items:center;justify-content:center;font-size:54px}
+.nt .tx{flex:1}.nt .tx div{display:flex;justify-content:space-between;font-size:34px;color:#555}.nt .tx div b{color:#111;font-size:38px}
+.nt p{font-size:44px;color:#111;margin-top:6px;line-height:1.2}
+#chip{top:1430px;background:#FF2B3A;color:#fff}
+</style></head><body>
+<div id="stage">
+ <div id="band"><div class="tl"></div></div>
+ <div id="world"><div id="panel">
+  <div class="hd"><span class="bk">‹</span><div class="gi">💬</div><div><b>Camille</b><small>en ligne</small></div></div>
+  <div id="msgs"></div>
+  <div id="lock"><div class="dt">samedi 19 juin</div><div class="ck">21:47</div><div id="nts"></div></div>
+ </div></div>
+ <div class="chipf" id="chip">Intérêt : <span id="sp">50</span> %</div>
+</div><div id="fx"></div>
+<script src="eng.js"></script><script>
+const AV={"Camille": "#E0409A"};
+const M=[[0.05, "Camille", "et toi tu fais quoi le soir ?"], [0.55, "ME", "je code une app 🚀"], [0.95, "Camille", "ah."], [1.35, "Camille", "genre une app de rencontre ?"], [1.75, "ME", "non une app pour"], [2.15, "Camille", "tu fais ça tous les soirs ?"], [2.55, "Camille", "même le samedi ?"], [2.95, "Camille", "bon je dois y aller"], [3.35, "Camille", "bonne chance pour ton app"], [3.9, "TYP", ""], [4.45, "ME", "ok"]];
+$('#msgs').innerHTML=M.map(([t,n,s],i)=>n==='ME'?`<div class="m me" id="m${i}"><div class="bu">${s}</div></div>`:n==='TYP'?`<div class="m me" id="m${i}"><div class="bu dots"><i></i><i></i><i></i></div></div>`:
+ `<div class="m" id="m${i}"><div class="av" style="background:${AV[n]}">${n[0]}</div><div class="bu"><small style="color:${AV[n]}">${n}</small>${s}</div></div>`).join('');
+const N=[[5.95, "Camille", "c’est toi l’app dont tout le monde parle ??"], [6.55, "Camille", "ma coloc l’utilise"], [7.15, "Camille", "tu fais quoi samedi ?"], [7.75, "Camille", "c’était une blague le « bonne chance » hein"], [8.35, "Camille", "tu codes ce soir ?"]];
+$('#nts').innerHTML=N.map(([t,n,s],i)=>`<div class="nt" id="n${i}"><div class="ic">💬</div><div class="tx"><div><b>Camille 💬</b><span>maintenant</span></div><p><b>${n} :</b> ${s}</p></div></div>`).join('');
+const DUR=12.2;
+const SND=[[0.05,'send',.5],...M.slice(1,9).map(([t],i)=>[t,'receive',.42-.025*i]),[3.9,'typing',.25],[4.45,'send',.35],[4.75,'lock',.45],[5.65,'swipe',.35],...N.map(([t])=>[t,'notification',.38]),[9.45,'success',.22]];
+const TITLES=[[0, "J’ai dit à mon date<br>que je codais <em>une app :</em>"], [4.75, "Intérêt :<br><em>0 %.</em>"], [5.7, "Six mois<br><em>plus tard :</em>"], [9.45, "Ça t’est déjà<br><em>arrivé ?</em>"]];
+function scene(t){
+  let acc=0;const view=1000-200-60;const H=[];
+  M.forEach(([at,n],i)=>{const el=$('#m'+i);const vis=t>=at&&!(n==='TYP'&&t>=4.45);el.style.display=vis?'flex':'none';if(vis){pop(el,t,at,.2,.4);H.push([at,el.offsetHeight+20])}});
+  const tot=H.reduce((a,[,h])=>a+h,0);const last=H.length?H[H.length-1]:[0,0];const lh=last[1]*(1-eo(seg(t,last[0],last[0]+.2)));
+  $('#msgs').style.transform=`translateY(${-Math.max(0,tot-lh-view)}px)`;
+  // soutien qui chute
+  const nmsg=M.filter(([at,n])=>at<=t&&n!=='ME'&&n!=='TYP').length;const sp=t<4.75?Math.max(0,50-nmsg*6):0;$('#sp').textContent=sp;
+  const chip=$('#chip');chip.style.opacity=t<5.65?1:Math.max(0,1-seg(t,5.65,5.85));
+  chip.style.transform=`translateX(calc(-50% + ${shake(t,4.75,.5,18)}px)) scale(${t>=4.75&&t<5.65?1+.35*back(seg(t,4.75,5)):1})`;
+  // écran verrouillé
+  const lk=$('#lock');lk.style.display=t>=5.65?'block':'none';lk.style.transform=`translateY(${(1-eo(seg(t,5.65,6)))*-1490}px)`;
+  N.forEach(([at],i)=>{const el=$('#n'+i);const k=seg(t,at,at+.3);el.style.opacity=t>=at?1:0;
+    const vis=N.map(([a],j)=>j).filter(j=>N[j][0]<=t).reverse();const order=vis.indexOf(i);let y=360;for(let q=0;q<order;q++)y+=$('#n'+vis[q]).offsetHeight+18;el.style.top=y+'px';el.style.transform=`translateY(${(1-eo(k))*-60}px) scale(${.85+.15*back(k)})`;el.style.zIndex=10-order});
+  cam(t,[[9.6,2.6,1.06,540,900,5]]);
+  freeze(t,4.75,5.65);flash(t,4.75);
+}
+</script></body></html>
